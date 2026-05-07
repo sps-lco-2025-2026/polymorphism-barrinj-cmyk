@@ -8,7 +8,7 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <ProjectReference Include="../PolymorphismExample.Lib/PolymorphismExample.Lib.csproj" />
+    <ProjectReference Include="..\Work.Lib\Work.Lib.csproj" />
   </ItemGroup>
 
 </Project>
